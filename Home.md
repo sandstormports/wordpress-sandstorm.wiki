@@ -4,13 +4,13 @@ Welcome to the wordpress-sandstorm wiki!
 The list of files which have been changed to make Wordpress run on Sandstorm is as follows.
 
 Remove `target=_"parent"` attributes to avoid the admin interface to leave the grain frame in Sandstorm. 
-- [ ] wp-admin/includes/class-bulk-plugin-upgrader-skin.php
-- [ ] wp-admin/includes/class-bulk-theme-upgrader-skin.php
-- [ ] wp-admin/includes/class-language-pack-upgrader-skin.php
-- [ ] wp-admin/includes/class-plugin-installer-skin.php
-- [ ] wp-admin/includes/class-plugin-upgrader-skin.php
-- [ ] wp-admin/includes/class-theme-installer-skin.php
-- [ ] wp-admin/includes/class-theme-upgrader-skin.php
+- [X] wp-admin/includes/class-bulk-plugin-upgrader-skin.php
+- [X] wp-admin/includes/class-bulk-theme-upgrader-skin.php
+- [X] wp-admin/includes/class-language-pack-upgrader-skin.php
+- [X] wp-admin/includes/class-plugin-installer-skin.php
+- [X] wp-admin/includes/class-plugin-upgrader-skin.php
+- [X] wp-admin/includes/class-theme-installer-skin.php
+- [X] wp-admin/includes/class-theme-upgrader-skin.php
 
 Upload is the only plugin installation option
 - [x] wp-admin/includes/class-wp-plugin-install-list-table.php
@@ -52,11 +52,10 @@ all 4 new, see https://github.com/wpsandstorm/wordpress/tree/master/wp-content/p
 ## deleted files
 - [x] wp-content/plugins/hello.php
 
-
 ## ignored changes
 have to test if it's still an issue first
-- [x] wp-includes/admin-bar.php
+- [ ] wp-includes/admin-bar.php
 see https://github.com/wpsandstorm/wordpress/commit/1585fcb91fa0bfa810accc1123d82278e2346c4a
 
-- [x] wp-includes/media.php
+- [ ] wp-includes/media.php
 see: https://github.com/wpsandstorm/wordpress/commit/fb930204f1ceb4565b32fe84121e55819faee812#diff-297bf46a572d5f80513d3fed476cd2a2
