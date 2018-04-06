@@ -1,19 +1,19 @@
 Welcome to the wordpress-sandstorm wiki!
 
-
+## Changed Files
 The list of files which have been changed to make Wordpress run on Sandstorm is as follows.
 
 - [x] wp-admin/includes/class-wp-plugin-install-list-table.php
 upload is the only plugin installation option, see https://github.com/wpsandstorm/wordpress/commit/26319d82314d639d757f19cbadd6f364b036aac9#diff-652e50c8b44e42875378115bdb26c1bc
 
-- [ ] wp-admin/includes/class-plugin-upgrader-skin.php
-- [ ] wp-admin/includes/class-theme-upgrader-skin.php
+Remove `target=_"parent"` attributes to avoid the admin interface to leave the grain frame in Sandstorm. 
 - [ ] wp-admin/includes/class-bulk-plugin-upgrader-skin.php
 - [ ] wp-admin/includes/class-bulk-theme-upgrader-skin.php
-- [ ] wp-admin/includes/class-plugin-installer-skin.php
-- [ ] wp-admin/includes/class-theme-installer-skin.php
 - [ ] wp-admin/includes/class-language-pack-upgrader-skin.php
-There are no target=_parent attributes anymore, see https://github.com/wpsandstorm/wordpress/commit/81760f7b90ce3c347b72748f7c68935d6149493e
+- [ ] wp-admin/includes/class-plugin-installer-skin.php
+- [ ] wp-admin/includes/class-plugin-upgrader-skin.php
+- [ ] wp-admin/includes/class-theme-installer-skin.php
+- [ ] wp-admin/includes/class-theme-upgrader-skin.php
 
 - [x] wp-admin/install.php
 It is still possible to simply replace the file with Drews version.
