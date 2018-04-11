@@ -1,4 +1,4 @@
-Welcome to the wordpress-sandstorm wiki!
+This is the [Sandstorm](https://sandstorm.io) package of [WordPress](https://wordpress.com/). It depends on [this fork](https://github.com/wpsandstorm/wordpress) of WordPress.
 
 ## Changed Files
 The list of files which have been changed to make Wordpress run on Sandstorm is as follows.
@@ -20,19 +20,19 @@ https://github.com/wpsandstorm/wordpress/commit/26319d82314d639d757f19cbadd6f364
 - [x] wp-admin/themes.php
 https://github.com/wpsandstorm/wordpress/commit/c897042b663ff0545cf8ebda418314625a7b780e#diff-baa9c214e3125e5b5892e68e69b309ed
 
-Install.php
+Remove install routine and add Sandstorm headers
 - [x] wp-admin/install.php
-It is still possible to simply replace the file with Drews version.
+See: https://github.com/wpsandstorm/wordpress/commit/f898ea2774be4b46c39e2454ffbd3acfb03ab10e#diff-9636b67c3bbe3b38c551b934996b85f6
 
-hide the 'Browse' button on the plugin upload page
+Hide the 'Browse' button on the plugin upload page
 - [x] wp-admin/plugin-install.php
 See https://github.com/wpsandstorm/wordpress/commit/802fca463d3a1ef19c35864ea812f12d24d21ace#diff-ca786a5013d5f6bca8d92163c8177813
 
-remove a usage of wp_get_referer
+Remove a usage of wp_get_referer
 - [x] wp-admin/plugins.php
 see https://github.com/wpsandstorm/wordpress/commit/db22b21e58dfbc6b2e752334cf7597234591e121#diff-4f90fb5ca9a2b55035d1d3ff7bbe52ae
 
-new user instructions
+New user instructions
 - [x] wp-admin/user-new.php
 see https://github.com/wpsandstorm/wordpress/commit/428cf2d8859639d45755242253c19d6466f0fa77#diff-202a404144d29388123d7075b098d345
 
