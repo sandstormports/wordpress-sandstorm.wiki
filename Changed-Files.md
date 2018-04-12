@@ -1,6 +1,3 @@
-This is the [Sandstorm](https://sandstorm.io) package of [WordPress](https://wordpress.com/). It depends on [this fork](https://github.com/wpsandstorm/wordpress) of WordPress.
-
-## Changed Files
 The list of files which have been changed to make Wordpress run on Sandstorm is as follows.
 
 Remove `target=_"parent"` attributes to avoid the admin interface to leave the grain frame in Sandstorm. 
