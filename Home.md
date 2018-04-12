@@ -1,7 +1,5 @@
 This is the [Sandstorm](https://sandstorm.io) package of [WordPress](https://wordpress.com/). It depends on [this fork](https://github.com/wpsandstorm/wordpress) of WordPress.
 
-![Wordpress main view](.sandstorm/app-graphics/wordpress_example_01.png)
-
 ## Build process
 
 The current build process has a lot of steps which need to be done manually. Anybody who is able to heklp us automate them is welcome to comment and help.
