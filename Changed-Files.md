@@ -45,6 +45,7 @@ see https://github.com/wpsandstorm/wordpress/blob/master/wp-content/plugins/sqli
 - [x] wp-content/plugins/wordpress-importer/readme.txt
 - [x] wp-content/plugins/wordpress-importer/wordpress-importer.php
 all 4 new, see https://github.com/wpsandstorm/wordpress/tree/master/wp-content/plugins/wordpress-importer -> this maybe needs an update too
+- [x] Language Support, See: https://github.com/sandstormports/wordpress/pull/1/commits
 
 ## deleted files
 - [x] wp-content/plugins/hello.php
