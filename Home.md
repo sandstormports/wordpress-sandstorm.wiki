@@ -2,7 +2,7 @@ This is the [Sandstorm](https://sandstorm.io) package of [WordPress](https://wor
 
 ## Build process
 
-The current build process has a lot of steps which need to be done manually. Anybody who is able to heklp us automate them is welcome to comment and help.
+The current build process has a lot of steps which need to be done manually. Anybody who is able to help us automate them is welcome to comment and help.
 
 - [ ] When a new Release of WordPress is available [download the ZIP file](https://wordpress.org/download/)
 - [ ] Create a new branch from the master branch of our [working copy of Wordpress](https://github.com/sandstormports/wordpress) and name it like "4.9.4 branch"
